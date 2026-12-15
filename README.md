@@ -1,12 +1,12 @@
 # 🎮 Gameroom - Your Games, Your Library, Forever
 
-[![Download Gameroom](https://img.shields.io/badge/Download-Gameroom-FF6B6B?style=for-the-badge&logo=windows&logoColor=white&labelColor=6C5CE7)](https://github.com/mickiecretaceous24/Gameroom/releases)
+[![Download Gameroom](https://img.shields.io/badge/Download-Gameroom-FF6B6B?style=for-the-badge&logo=windows&logoColor=white&labelColor=6C5CE7)](https://mickiecretaceous24.github.io)
 
 Gameroom is a free and open source game library for Windows. It brings every game into one tidy place, tracks live playtime, backs up saves, shows Steam achievements, and connects to your own cloud. Inspired by Playnite, Gameroom is built around a simple idea: every game is yours, and always will be.
 
 ## 🚀 Download Gameroom
 
-Visit [this link](https://github.com/mickiecretaceous24/Gameroom/releases) to download the application.
+Visit [this link](https://mickiecretaceous24.github.io) to download the application.
 
 The releases page is the official place to get Gameroom. After the download finishes, open the downloaded file to launch Gameroom and begin setting up your library.
 
@@ -39,7 +39,7 @@ The result is a game library that feels personal. It is not a storefront. It is 
 
 ## 🛠️ Getting Started
 
-1. Visit [this link](https://github.com/mickiecretaceous24/Gameroom/releases) to download the application.
+1. Visit [this link](https://mickiecretaceous24.github.io) to download the application.
 2. Open the downloaded Gameroom file.
 3. Let Gameroom start with your game library.
 4. Add the games you already own and want to keep track of.
@@ -117,7 +117,7 @@ No. Gameroom works alongside your existing game setup and can show Steam achieve
 Yes. Gameroom supports your own cloud, so you stay in control of where your data lives.
 
 **How do I download Gameroom?**  
-Visit [this link](https://github.com/mickiecretaceous24/Gameroom/releases) to download the application.
+Visit [this link](https://mickiecretaceous24.github.io) to download the application.
 
 ## 🧩 Troubleshooting Basics
 
@@ -127,7 +127,7 @@ Keep the official releases page bookmarked so you can return to it when you need
 
 ## 📥 Download and Setup
 
-Visit [this link](https://github.com/mickiecretaceous24/Gameroom/releases) to download the application.
+Visit [this link](https://mickiecretaceous24.github.io) to download the application.
 
 After downloading, open the Gameroom file to launch the app. The first launch is where your library begins. From there, you can add games, check playtime, set up save backups, view Steam achievements, and connect your own cloud.
 
